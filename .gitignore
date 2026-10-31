@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+api/v3/target/
+**/bin/
+**/obj/
+.env
